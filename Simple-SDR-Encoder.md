@@ -24,7 +24,7 @@ The diagram below shows how the first 9 values are encoded to an SDR with these 
 - X/Y: 12x12
 ![SDR Encoder](https://github.com/jkane1628/HtmControlCenter/blob/SDREncoder/wikidiagrams/sample_sdr_1.png)
 
-In this example you can see the pattern that is being formulated.  In this example, 142 unique values can be encoded in the 144 cell matrix.  Granted, there isn't much activation, and not much overlap, but this shows the mechanism.
+In this example you can see the pattern that is being formulated, for more detail, look into the source code (sdr.cpp).  In this example, 142 unique values can be encoded in the 144 cell matrix.  Granted, there isn't much activation, and not much overlap, but this shows the mechanism.  Larger range and active values can create SDR with much more overlap, and a larger number of values that can be represented.
 
 Since we would like to have some overlap with neighboring values, the table below shows the amount of overlap for the given values.
 
