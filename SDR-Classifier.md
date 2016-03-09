@@ -10,3 +10,4 @@ In some cases the HTM will not give an input prediction.  In the case of our cla
 
 One other thing to note in the GUI graph displaying the overlap amount, is that the values have been normalized.  Many cases, the overlap sums will be quite large and the neighboring values will be very close.  Seeing the difference in the bar sizes either need the axes adjusted, or the values normalized.  To get both the overlap and notOverlap on the same graph, normalization is used today.
  
+![](https://github.com/jkane1628/HtmControlCenter/blob/SDREncoder/wikidiagrams/classifier_1.png)
