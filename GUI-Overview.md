@@ -13,8 +13,11 @@ Using the HTM view windows, the input space or region space can be viewed.  By c
 The top left graph represents the configured Classifier object.  It graphs the input value before being converted to the SDR.  It also graphs the reconstructed output (classified) value for a given amount of steps in to the future.  The grey line at the bottom is the error between the predicted value and the actual input that was received in the future time step. 
 
 ##Command Line Interface (CLI) 
-The CLI allows the user to interactively work with the HTM.  It can help the user load networks, step, and other features from the command line (much faster than the menus).  It also serves as a logging window.
+The CLI allows the user to interactively work with the HTM.  It can help the user load networks, step, and other features from the command line (much faster than the menus).  It also serves as a logging window.  The goal of the CLI is to allow the user to interact with the GUI portion of the control center and observe the HTM network.  Configuration of the HTM is done through the .xml network file.
 
+##Future Features
+- Add a new configuration tab for adjusting the graphing capabilities (like when it updates)
+- Add config for connecting to a remote application like the Q Learning demo, or a robotic simulation package.  Probably a socket interface, maybe COM.
 
 
 
